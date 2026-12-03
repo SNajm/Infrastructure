@@ -29,7 +29,8 @@ case "$APP" in
   sovereign) GROUP=sovereignmgr; EXTRA="" ;;
   ravenhold) GROUP=ravenholdmgr; EXTRA=", /usr/bin/systemctl is-active ravenhold, /usr/bin/journalctl -u ravenhold -n 60 --no-pager" ;;
   mimir)     GROUP=mimirmgr;     EXTRA="" ;;
-  *) die "usage: sudo bash $0 <exchequer|ashborne|sovereign|ravenhold|mimir> <stage|take|return>" ;;
+  seanchai)  GROUP=seanchaimgr;  EXTRA="" ;;   # P023 C001.261201T2031
+  *) die "usage: sudo bash $0 <exchequer|ashborne|sovereign|ravenhold|mimir|seanchai> <stage|take|return>" ;;
 esac
 case "$MODE" in stage|take|return) ;; *) die "mode must be stage, take or return" ;; esac
 

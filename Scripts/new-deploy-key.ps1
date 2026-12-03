@@ -16,7 +16,7 @@
     Chat ID  C001.261031T2215
 #>
 param(
-    [Parameter(Mandatory)][ValidateSet('exchequer', 'ashborne', 'sovereign', 'ravenhold', 'mimir')][string] $App
+    [Parameter(Mandatory)][ValidateSet('exchequer', 'ashborne', 'sovereign', 'ravenhold', 'mimir', 'seanchai')][string] $App
 )
 Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'

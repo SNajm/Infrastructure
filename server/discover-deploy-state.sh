@@ -3,7 +3,7 @@
 # Run from the dev PC, once per web server:
 #   ssh -i <a key glyphadmin accepts> glyphadmin@<server> 'bash -s' < server/discover-deploy-state.sh
 set -u
-apps="ashborne exchequer sovereign ravenhold mimir"
+apps="ashborne exchequer sovereign ravenhold mimir seanchai"
 
 section() { printf '\n===== %s\n' "$1"; }
 
@@ -33,7 +33,7 @@ section "glyphadmin's no-password sudo rules"
 sudo -n -l 2>&1
 
 section "systemd units and timers that may write app files"
-systemctl list-unit-files --no-pager 2>/dev/null | grep -Ei 'vault|cert|pki|ashborne|exchequer|sovereign|ravenhold|mimir'
+systemctl list-unit-files --no-pager 2>/dev/null | grep -Ei 'vault|cert|pki|ashborne|exchequer|sovereign|ravenhold|mimir|seanchai'
 for u in $(systemctl list-unit-files --no-pager --no-legend 2>/dev/null | awk '{print $1}' | grep -Ei 'vault|cert|pki'); do
   echo "--- $u"; systemctl cat "$u" 2>/dev/null | grep -E '^(User|Group|ExecStart|ReadWritePaths|OnCalendar)='
 done
