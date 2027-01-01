@@ -5,8 +5,8 @@
 # command. The only write is a test file in the app's own folder, removed straight away.
 set -u
 CHAT_ID=C001.261031T2215
-APPS="exchequer ashborne sovereign ravenhold mimir seanchai"
-declare -A GROUP=([exchequer]=excheqmgr [ashborne]=ashbornemgr [sovereign]=sovereignmgr [ravenhold]=ravenholdmgr [mimir]=mimirmgr [seanchai]=seanchaimgr)
+APPS="exchequer ashborne sovereign ravenhold mimir seanchai elite"
+declare -A GROUP=([exchequer]=excheqmgr [ashborne]=ashbornemgr [sovereign]=sovereignmgr [ravenhold]=ravenholdmgr [mimir]=mimirmgr [seanchai]=seanchaimgr [elite]=elitemgr)
 
 APP=${1:-}
 [ -n "${GROUP[$APP]:-}" ] || { echo "usage: bash -s <app>"; exit 2; }
