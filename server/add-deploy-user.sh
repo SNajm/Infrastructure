@@ -30,7 +30,8 @@ case "$APP" in
   ravenhold) GROUP=ravenholdmgr; EXTRA=", /usr/bin/systemctl is-active ravenhold, /usr/bin/journalctl -u ravenhold -n 60 --no-pager" ;;
   mimir)     GROUP=mimirmgr;     EXTRA="" ;;
   seanchai)  GROUP=seanchaimgr;  EXTRA="" ;;   # P023 C001.261201T2031
-  *) die "usage: sudo bash $0 <exchequer|ashborne|sovereign|ravenhold|mimir|seanchai> <stage|take|return>" ;;
+  elite)     GROUP=elitemgr;     EXTRA="" ;;   # P036 ELT01.14
+  *) die "usage: sudo bash $0 <exchequer|ashborne|sovereign|ravenhold|mimir|seanchai|elite> <stage|take|return>" ;;
 esac
 case "$MODE" in stage|take|return) ;; *) die "mode must be stage, take or return" ;; esac
 

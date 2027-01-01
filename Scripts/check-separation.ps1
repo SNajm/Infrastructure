@@ -15,7 +15,7 @@
     Chat ID  C001.261031T2215
 #>
 param(
-    [Parameter(Mandatory)][ValidateSet('exchequer', 'ashborne', 'sovereign', 'ravenhold', 'mimir', 'seanchai')][string] $App,
+    [Parameter(Mandatory)][ValidateSet('exchequer', 'ashborne', 'sovereign', 'ravenhold', 'mimir', 'seanchai', 'elite')][string] $App,
     [Parameter(Mandatory)][ValidateSet('GlyphScribe', 'GlyphWarden')][string] $Server
 )
 Set-StrictMode -Version Latest
